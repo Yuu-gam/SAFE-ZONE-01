@@ -6,9 +6,10 @@ public class SpaceDicManager : MonoBehaviour
     public Image TargetImage;
     public Sprite[] activeSpaceDic = new Sprite[4];
     public Sprite[] originalSpaceDic = new Sprite[4];
-
+   
     private int page = 0;
 
+    
     public void changePage()
     {
         page++;

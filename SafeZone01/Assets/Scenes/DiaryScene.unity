@@ -291,6 +291,11 @@ MonoBehaviour:
   - {fileID: 4804446361586417100, guid: 894dfde64a1fe574dad950df20fe0113, type: 3}
   - {fileID: 4804446361586417100, guid: 894dfde64a1fe574dad950df20fe0113, type: 3}
   - {fileID: 4804446361586417100, guid: 894dfde64a1fe574dad950df20fe0113, type: 3}
+  activeBurtton:
+  - {fileID: 1199547367}
+  - {fileID: 788966622}
+  - {fileID: 1170249925}
+  - {fileID: 877671598}
 --- !u!1 &203844586
 GameObject:
   m_ObjectHideFlags: 0
@@ -1267,7 +1272,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &788966623
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1533,7 +1538,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &877671599
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2011,7 +2016,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1170249926
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2144,7 +2149,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1199547368
 RectTransform:
   m_ObjectHideFlags: 0

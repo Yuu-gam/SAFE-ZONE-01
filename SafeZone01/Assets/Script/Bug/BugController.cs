@@ -68,7 +68,7 @@ public class BugController : MonoBehaviour
         {
             cooldownTimer -= Time.deltaTime;
         }
-        if (GPSManager.Instance.SpaceNum == 0 && !isHiding && cooldownTimer <= 0f)
+        if (GameManager.Instance.spacenum == 0 && !isHiding && cooldownTimer <= 0f)
         {
             if (Random.value < hidePerSecond * Time.deltaTime)
             {
@@ -79,7 +79,7 @@ public class BugController : MonoBehaviour
 
 
         //형광안료종이라면 트레일 출력
-        if (GPSManager.Instance.SpaceNum == 2) 
+        if (GameManager.Instance.spacenum == 2) 
         {
             SpawnInkTrail();
         }
@@ -180,7 +180,7 @@ public class BugController : MonoBehaviour
     public void CatchBug()
     {
         int[] bug = GameManager.Instance.globalbug;
-        int space = GPSManager.Instance.SpaceNum;
+        int space = GameManager.Instance.spacenum;
 
         if (bugSpawner == null)
         {

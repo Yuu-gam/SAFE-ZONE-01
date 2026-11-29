@@ -9,7 +9,6 @@ public class GPSManager : MonoBehaviour
     public double UserLatitude;  // 위도
     public double UserLongitude; // 경도
     
-    public int SpaceNum; // 건물
 
     // 장소, 시작-끝 위도, 시작-끝 경도
     private double[,,] SpaceGPS = new double[4, 2, 2];
@@ -51,22 +50,29 @@ public class GPSManager : MonoBehaviour
         SpaceGPS[3, 1, 0] = 126.95460824117957;
         SpaceGPS[3, 1, 1] = 126.95538991962945;
         */
-        
+        /*
         // 테스트용 내 직장 주소
         SpaceGPS[2, 0, 0] = 37.634065772571816;
         SpaceGPS[2, 0, 1] = 37.63367430552205;
         SpaceGPS[2, 1, 0] = 126.91823682050416;
         SpaceGPS[2, 1, 1] = 126.918905671409;
-        
-       
+        */
+
+        // 데스크탑 테스트용 
+        SpaceGPS[2, 0, 0] = 1;
+        SpaceGPS[2, 0, 1] = -1;
+        SpaceGPS[2, 1, 0] = -1;
+        SpaceGPS[2, 1, 1] = 1;
+
         // 테스트용 우리집 주소
         SpaceGPS[3, 0, 0] = 37.62143806712991;
         SpaceGPS[3, 0, 1] = 37.62110525025554;
         SpaceGPS[3, 1, 0] = 126.92442121479985;
         SpaceGPS[3, 1, 1] = 126.92528242492665;
-        
 
-        SpaceNum = 100; 
+
+        GameManager.Instance.spacenum = 100;
+        
     }
 
     private IEnumerator Start()
@@ -114,14 +120,14 @@ public class GPSManager : MonoBehaviour
             {
                 if(UserLatitude >= SpaceGPS[i, 0, 1] && UserLongitude <= SpaceGPS[i, 1, 1])
                 {
-                    SpaceNum = i;
+                    GameManager.Instance.spacenum = i;
                     GameManager.Instance.globalspace[i] = 1;
                     break;
                 }
             }
         }
 
-        Debug.Log(SpaceNum);
+        Debug.Log(GameManager.Instance.spacenum);
 
     }
 }

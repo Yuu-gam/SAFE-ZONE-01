@@ -7,6 +7,8 @@ public class GameManager : MonoBehaviour
     
     public int[] globalspace = new int[4];
     public int[] globalbug = new int[4];
+    public int spacenum;
+
 
     private void Awake()
     {

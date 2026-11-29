@@ -148,7 +148,7 @@ public class BugSpawner : MonoBehaviour
 
     GameObject SelectBug()
     {
-        int space = GPSManager.Instance.SpaceNum;
+        int space = GameManager.Instance.spacenum;
 
         //프리팹이 비지 않고, space값이 0~3 사이 일 때
         if (PF_Bug != null && space < PF_Bug.Length && 0 <= space && space < 4)

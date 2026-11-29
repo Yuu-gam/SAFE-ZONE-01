@@ -7,7 +7,18 @@ public class SpaceManager : MonoBehaviour
     public GameObject targetObject;
     public Image targetImage;
     public Sprite[] changedSprite = new Sprite[4];
+    public GameObject[] activeBurtton = new GameObject[4];
 
+    private void Start()
+    {
+        for (int i = 0; i < 4; i++)
+        {
+            if (GameManager.Instance.globalbug[i] == 1 && GameManager.Instance.globalspace[i] == 1)
+            {
+                activeBurtton[i].SetActive(true);
+            }
+        }
+    }
     public void visitSpace(int spaceIndex)
     {
         GameManager.Instance.globalbug[spaceIndex] = 1;
