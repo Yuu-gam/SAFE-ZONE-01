@@ -11,6 +11,7 @@ public class SpaceManager : MonoBehaviour
     public void visitSpace(int spaceIndex)
     {
         GameManager.Instance.globalbug[spaceIndex] = 1;
+        GameManager.Instance.globalspace[spaceIndex] = 1;
     }
 
     public void viewDiary(int diaryIndex)
