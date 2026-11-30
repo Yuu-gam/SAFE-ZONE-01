@@ -1,6 +1,5 @@
 using System.Collections;
 using UnityEngine;
-using static UnityEditor.ShaderGraph.Internal.KeywordDependentCollection;
 
 public class GPSManager : MonoBehaviour
 {
@@ -69,9 +68,6 @@ public class GPSManager : MonoBehaviour
         SpaceGPS[3, 0, 1] = 37.62110525025554;
         SpaceGPS[3, 1, 0] = 126.92442121479985;
         SpaceGPS[3, 1, 1] = 126.92528242492665;
-
-
-        GameManager.Instance.spacenum = 100;
         
     }
 
@@ -113,8 +109,10 @@ public class GPSManager : MonoBehaviour
 
         Debug.Log("위도: " + UserLatitude);
         Debug.Log("경도: " + UserLongitude);
-        
-        for(int i = 0; i < 4; i++)
+
+        GameManager.Instance.spacenum = -1;
+
+        for (int i = 0; i < 4; i++)
         {
             if(UserLatitude <= SpaceGPS[i, 0, 0] && UserLongitude >= SpaceGPS[i, 1, 0])
             {
