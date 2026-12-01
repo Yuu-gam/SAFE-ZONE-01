@@ -31,23 +31,23 @@ public class GPSManager : MonoBehaviour
         SpaceGPS[0, 1, 0] = 126.95405990910596;
         SpaceGPS[0, 1, 1] = 126.9547821080415;
         // 자하관
-        SpaceGPS[1, 0, 0] = 37.60124859560085;
-        SpaceGPS[1, 0, 1] = 37.600807467029576;
-        SpaceGPS[1, 1, 0] = 126.95392154556986;
-        SpaceGPS[1, 1, 1] = 126.95484474013583;
+        SpaceGPS[3, 0, 0] = 37.60124859560085;
+        SpaceGPS[3, 0, 1] = 37.600807467029576;
+        SpaceGPS[3, 1, 0] = 126.95392154556986;
+        SpaceGPS[3, 1, 1] = 126.95484474013583;
 
         /*
-        // 월해관
+        // 미술관
         SpaceGPS[2, 0, 0] = 37.60409196707935;
         SpaceGPS[2, 0, 1] = 37.60348412577691;
         SpaceGPS[2, 1, 0] = 126.95587613377928;
         SpaceGPS[2, 1, 1] = 126.95675981224217;
         
         // 미백관
-        SpaceGPS[3, 0, 0] = 37.6033121297319;
-        SpaceGPS[3, 0, 1] = 37.60283940788239;
-        SpaceGPS[3, 1, 0] = 126.95460824117957;
-        SpaceGPS[3, 1, 1] = 126.95538991962945;
+        SpaceGPS[1, 0, 0] = 37.6033121297319;
+        SpaceGPS[1, 0, 1] = 37.60283940788239;
+        SpaceGPS[1, 1, 0] = 126.95460824117957;
+        SpaceGPS[1, 1, 1] = 126.95538991962945;
         */
         /*
         // 테스트용 내 직장 주소
@@ -64,10 +64,10 @@ public class GPSManager : MonoBehaviour
         SpaceGPS[2, 1, 1] = 1;
 
         // 테스트용 우리집 주소
-        SpaceGPS[3, 0, 0] = 37.62143806712991;
-        SpaceGPS[3, 0, 1] = 37.62110525025554;
-        SpaceGPS[3, 1, 0] = 126.92442121479985;
-        SpaceGPS[3, 1, 1] = 126.92528242492665;
+        SpaceGPS[1, 0, 0] = 37.62143806712991;
+        SpaceGPS[1, 0, 1] = 37.62110525025554;
+        SpaceGPS[1, 1, 0] = 126.92442121479985;
+        SpaceGPS[1, 1, 1] = 126.92528242492665;
         
     }
 
@@ -120,6 +120,7 @@ public class GPSManager : MonoBehaviour
                 {
                     GameManager.Instance.spacenum = i;
                     GameManager.Instance.globalspace[i] = 1;
+                    GameManager.Instance.PPupdate();
                     break;
                 }
             }
