@@ -915,7 +915,7 @@ MonoBehaviour:
   - {fileID: 9192760444170759179, guid: 712dc15bc755b304f9382069bd390ab9, type: 3}
   - {fileID: 9192760444170759179, guid: 50ea20f7d0af69243ae34ce74d0174e6, type: 3}
   - {fileID: 9192760444170759179, guid: 1dfc0b8006fed2d46b520d275f6c7768, type: 3}
-  spawnProbability: 30
+  spawnProbability: 100
   maxSpawn: 3
   currentSpawned: 0
 --- !u!1 &1216476364

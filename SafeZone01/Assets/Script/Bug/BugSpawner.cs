@@ -93,20 +93,21 @@ public class BugSpawner : MonoBehaviour
             {
                 Vector3 planeCenter = plane.transform.TransformPoint(plane.center);
 
-                // 2. 카메라와의 거리 계산
+                //카메라와의 거리 계산
                 float distance = Vector3.Distance(arCamera.transform.position, planeCenter);
                 if (distance < minSpawnDistance || distance > maxSpawnDistance)
                 {
                     continue; // 너무 가깝거나 멀면 패스
                 }
 
-                // 3. 카메라 시야(Viewport) 안에 있는지 확인 (Z > 0은 카메라 앞쪽)
+                //카메라 시야(Viewport) 안에 있는지 확인
                 Vector3 viewportPos = arCamera.WorldToViewportPoint(planeCenter);
                 if (viewportPos.z > 0 &&
                     viewportPos.x >= 0.0f && viewportPos.x <= 1.0f &&
                     viewportPos.y >= 0.0f && viewportPos.y <= 1.0f)
                 {
                     validPlanes.Add(plane);
+                    Debug.Log("스폰 가능한 바닥 인식");
                 }
             }
         }

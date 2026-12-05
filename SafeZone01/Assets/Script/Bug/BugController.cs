@@ -12,8 +12,8 @@ public class BugController : MonoBehaviour
     public BugSpawner bugSpawner;
     private Camera arCamera;
 
-    public float speed = 0.5f; //속도
-    public float moveRadius = 0.5f; //이동 반경
+    private float speed = 0.8f; //속도
+    private float moveRadius = 0.5f; //이동 반경
     private Vector3 targetPosition; //목표 지점
 
     private bool isDestroyed = false;
@@ -241,7 +241,7 @@ public class BugController : MonoBehaviour
 
         if(Vector3.Distance(transform.position, lastInkPosition) >= minInkDistance)
         {
-            Vector3 inkPos = new Vector3(transform.position.x, transform.position.y + 0.005f, transform.position.z);
+            Vector3 inkPos = new Vector3(transform.position.x, transform.position.y, transform.position.z);
             Instantiate(PF_Ink, inkPos, PF_Ink.transform.rotation);
             lastInkPosition = transform.position;
         }
