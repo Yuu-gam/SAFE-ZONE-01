@@ -9,7 +9,18 @@ public class SpaceDicManager : MonoBehaviour
    
     private int page = 0;
 
-    
+    public void Start()
+    {
+        if (GameManager.Instance.globalspace[0] == 1)
+        {
+            TargetImage.sprite = activeSpaceDic[0];
+        }
+        else if (GameManager.Instance.globalspace[0] == 0)
+        {
+            TargetImage.sprite = originalSpaceDic[0];
+        }
+    }
+
     public void changePage()
     {
         page++;
