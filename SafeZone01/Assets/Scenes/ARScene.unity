@@ -918,6 +918,11 @@ MonoBehaviour:
   spawnProbability: 100
   maxSpawn: 3
   currentSpawned: 0
+  PF_InkBug:
+  - {fileID: 9192760444170759179, guid: 50ea20f7d0af69243ae34ce74d0174e6, type: 3}
+  - {fileID: 9192760444170759179, guid: f7802effd0a4c894eb10b1c5de2adf76, type: 3}
+  - {fileID: 9192760444170759179, guid: 5d8a25ce07b013745acb037d47e0b4b9, type: 3}
+  - {fileID: 9192760444170759179, guid: 83c41db473e03704bbb1e2186cb1c643, type: 3}
 --- !u!1 &1216476364
 GameObject:
   m_ObjectHideFlags: 0
@@ -1067,7 +1072,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1552924664
 MonoBehaviour:
   m_ObjectHideFlags: 0

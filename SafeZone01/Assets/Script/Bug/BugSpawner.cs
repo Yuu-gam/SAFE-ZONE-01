@@ -13,8 +13,8 @@ public class BugSpawner : MonoBehaviour
     ARPlaneManager arPlaneManager;
     private Camera arCamera;
 
-    public float spawnProbability = 50f;    //벌레 생성 확률
-    public int maxSpawn = 3;              //벌레 생성 최대 마리 수
+    [SerializeField] private float spawnProbability = 100f;    //벌레 생성 확률
+    [SerializeField] private int maxSpawn = 3;              //벌레 생성 최대 마리 수
     public int currentSpawned = 0;         //현재 생성된 벌레 마리 수
     private float checkInterval = 2.0f;     //바닥 인식 텀
 
@@ -23,6 +23,10 @@ public class BugSpawner : MonoBehaviour
     private float maxSpawnDistance = 3.0f;
 
     private Coroutine spawnRoutine;
+
+    //형광안료종
+    [SerializeField] private GameObject[] PF_InkBug;
+    public static int inkBugNum;
 
 
     private void Start()
@@ -70,7 +74,7 @@ public class BugSpawner : MonoBehaviour
             if (rand <= spawnProbability)
             {
                 ARPlane randomPlane = GetRandomPlane();
-                if(randomPlane != null)
+                if(randomPlane != null && currentSpawned <= maxSpawn)
                 {
                     SpawnBug(randomPlane);
                 }
@@ -153,6 +157,11 @@ public class BugSpawner : MonoBehaviour
         //프리팹이 비지 않고, space값이 0~3 사이 일 때
         if (PF_Bug != null && space < PF_Bug.Length && 0 <= space && space < 4)
         {
+            if(space == 2) //형광안료종은 4개의 프리팹 중 랜덤 1택
+            {
+                inkBugNum = Random.Range(0, PF_InkBug.Length);
+                return PF_InkBug[inkBugNum];
+            }
             return PF_Bug[space];
         }
         return null;

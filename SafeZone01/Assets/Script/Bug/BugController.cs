@@ -12,12 +12,12 @@ public class BugController : MonoBehaviour
     public BugSpawner bugSpawner;
     private Camera arCamera;
 
-    private float speed = 0.8f; //속도
+    [SerializeField] private float speed = 0.8f; //속도
     private float moveRadius = 0.5f; //이동 반경
     private Vector3 targetPosition; //목표 지점
 
+    [SerializeField] private int catchCount = 0; //포획 횟수 확인
     private bool isDestroyed = false;
-    private int catchCount = 0; //포획 횟수 확인
 
 
     //글리치종
@@ -31,7 +31,8 @@ public class BugController : MonoBehaviour
 
 
     //형광안료종
-    public GameObject PF_Ink;
+    [SerializeField] private GameObject PF_Ink;
+    [SerializeField] private Color inkColor = Color.white; 
     private float minInkDistance = 0.05f;
     private Vector3 lastInkPosition;
 
@@ -234,16 +235,25 @@ public class BugController : MonoBehaviour
     //형광안료종 트레일 출력
     void SpawnInkTrail()
     {
-        if(PF_Ink == null)
+        if (PF_Ink == null)
         {
             return;
         }
 
         if(Vector3.Distance(transform.position, lastInkPosition) >= minInkDistance)
         {
-            Vector3 inkPos = new Vector3(transform.position.x, transform.position.y, transform.position.z);
-            Instantiate(PF_Ink, inkPos, PF_Ink.transform.rotation);
+            GameObject spawnedInk = Instantiate(PF_Ink, transform.position, PF_Ink.transform.rotation);
+            TransformColor(spawnedInk, inkColor);
             lastInkPosition = transform.position;
+        }
+    }
+
+    void TransformColor(GameObject target, Color color)
+    {
+        if(target.TryGetComponent<SpriteRenderer>(out var spriteRenderer))
+        {
+            spriteRenderer.color = color;
+            return;
         }
     }
 }
