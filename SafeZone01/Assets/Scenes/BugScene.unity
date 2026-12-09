@@ -740,15 +740,15 @@ RectTransform:
   m_GameObject: {fileID: 400060427}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1490381762}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 200}
-  m_SizeDelta: {x: 200, y: 100}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 494, y: 784}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &400060429
 MonoBehaviour:
@@ -764,7 +764,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DiaryManager
   bug_index: 1
   targetImage: {fileID: 400060430}
-  changedSprite: {fileID: -9160987577138628238, guid: 215687feeab0b7445b4a1cd86c82c2e1, type: 3}
+  changedSprite: {fileID: -1517447425218147665, guid: 485b7713c789f4148a95da75ab572f5c, type: 3}
 --- !u!114 &400060430
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -785,7 +785,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -1517447425218147665, guid: 485b7713c789f4148a95da75ab572f5c, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -958,7 +958,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &866362617
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1695,15 +1695,15 @@ RectTransform:
   m_Children:
   - {fileID: 1375374757}
   - {fileID: 2132886367}
+  - {fileID: 1944472724}
+  - {fileID: 400060428}
+  - {fileID: 1507829628}
+  - {fileID: 1528174433}
   - {fileID: 269431117}
   - {fileID: 938931542}
   - {fileID: 36478495}
   - {fileID: 866362617}
   - {fileID: 241892125}
-  - {fileID: 1944472724}
-  - {fileID: 400060428}
-  - {fileID: 1507829628}
-  - {fileID: 1528174433}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1739,7 +1739,7 @@ RectTransform:
   m_GameObject: {fileID: 1507829627}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1490381762}
@@ -1747,7 +1747,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 200, y: 100}
+  m_SizeDelta: {x: 494, y: 784}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1507829629
 MonoBehaviour:
@@ -1763,7 +1763,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DiaryManager
   bug_index: 2
   targetImage: {fileID: 1507829630}
-  changedSprite: {fileID: -9160987577138628238, guid: 215687feeab0b7445b4a1cd86c82c2e1, type: 3}
+  changedSprite: {fileID: 8936355596325935876, guid: d41cd066fef75dc49a02a1ffd691e459, type: 3}
 --- !u!114 &1507829630
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1830,15 +1830,15 @@ RectTransform:
   m_GameObject: {fileID: 1528174432}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1490381762}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -200}
-  m_SizeDelta: {x: 200, y: 100}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 494, y: 784}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1528174434
 MonoBehaviour:
@@ -1854,7 +1854,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DiaryManager
   bug_index: 3
   targetImage: {fileID: 1528174435}
-  changedSprite: {fileID: -9160987577138628238, guid: 215687feeab0b7445b4a1cd86c82c2e1, type: 3}
+  changedSprite: {fileID: -7163371531028141484, guid: be951b35f576d2540ba99c785d32dfec, type: 3}
 --- !u!114 &1528174435
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2195,15 +2195,15 @@ RectTransform:
   m_GameObject: {fileID: 1944472723}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1490381762}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 400}
-  m_SizeDelta: {x: 200, y: 100}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 494, y: 784}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1944472725
 MonoBehaviour:
@@ -2219,7 +2219,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DiaryManager
   bug_index: 0
   targetImage: {fileID: 1944472726}
-  changedSprite: {fileID: -9160987577138628238, guid: 215687feeab0b7445b4a1cd86c82c2e1, type: 3}
+  changedSprite: {fileID: 7786229506007390176, guid: c6366d14a9c50e74d9d7cee7ba46deeb, type: 3}
 --- !u!114 &1944472726
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2240,7 +2240,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 7786229506007390176, guid: c6366d14a9c50e74d9d7cee7ba46deeb, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
