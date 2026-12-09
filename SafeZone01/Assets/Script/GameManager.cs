@@ -1,4 +1,7 @@
+using Unity.VectorGraphics;
 using UnityEngine;
+using UnityEngine.Audio;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
@@ -8,7 +11,8 @@ public class GameManager : MonoBehaviour
     public int[] globalspace = new int[4];
     public int[] globalbug = new int[4];
     public int spacenum;
-
+    public AudioSource audioSource;
+    public AudioClip bgm;
 
     private void Awake()
     {
@@ -23,5 +27,14 @@ public class GameManager : MonoBehaviour
         {
             Destroy(gameObject);
         }
+
+        
+         audioSource.clip = bgm;
+         audioSource.loop = true;
+         audioSource.Play();
+        
+
     }
+
+
 }
