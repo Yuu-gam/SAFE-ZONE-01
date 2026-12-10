@@ -145,6 +145,7 @@ public class GPSManager : MonoBehaviour
                 {
                     GameManager.Instance.spacenum = i;
                     GameManager.Instance.globalspace[i] = 1;
+                    GameManager.Instance.PPupdate();
                     break;
                 }
             }

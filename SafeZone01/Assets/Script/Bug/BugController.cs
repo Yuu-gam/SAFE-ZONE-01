@@ -203,6 +203,7 @@ public class BugController : MonoBehaviour
             bug[space] = 1;
             RemoveBug();
         }
+        GameManager.Instance.PPupdate();
     }
 
 

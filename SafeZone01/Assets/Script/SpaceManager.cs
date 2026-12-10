@@ -23,6 +23,7 @@ public class SpaceManager : MonoBehaviour
     {
         GameManager.Instance.globalbug[spaceIndex] = 1;
         GameManager.Instance.globalspace[spaceIndex] = 1;
+        GameManager.Instance.PPupdate();
     }
 
     public void viewDiary(int diaryIndex)
