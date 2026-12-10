@@ -25,7 +25,7 @@ public class GPSManager : MonoBehaviour
             Destroy(gameObject);
         }
 
-        /*
+        
         // 공학관
         SpaceGPS[0, 0, 0] = 37.6018320408996;
         SpaceGPS[0, 0, 1] = 37.601384077026474;
@@ -50,11 +50,10 @@ public class GPSManager : MonoBehaviour
         SpaceGPS[3, 1, 0] = 126.95392154556986;
         SpaceGPS[3, 1, 1] = 126.95484474013583;
         
-        */
+        
 
-        // 영상 촬영용 주소
-
-
+        /*  테스트용
+        
         // 우리집
         SpaceGPS[0, 0, 0] = 37.62070762700889;
         SpaceGPS[0, 0, 1] = 37.62020661970555;
@@ -80,7 +79,7 @@ public class GPSManager : MonoBehaviour
         SpaceGPS[3, 1, 1] = 126.92372238886533;
 
 
-        /*
+        
         37.562131528257765
         126.99011342398948
         37.560852459448576
