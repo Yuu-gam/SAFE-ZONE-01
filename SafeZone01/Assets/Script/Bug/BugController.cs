@@ -188,13 +188,13 @@ public class BugController : MonoBehaviour
             return;
         }
 
-        if(space == 3)
+        if(space == 1) //미백관 - 거대종
         {
             catchCount++;
             Debug.Log($"포획 시도:{catchCount}");
             if (catchCount >= 5)
             {
-                bug[3] = 1;
+                bug[space] = 1;
                 RemoveBug();
             }
         }
